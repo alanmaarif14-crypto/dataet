@@ -1,0 +1,301 @@
+﻿id_santri;nama_santri;kelas;jenis_tagihan;jumlah_tagihan;jatuh_tempo;pembayaran;keterlambatan
+S001;M ilham jamil;A;Makan;250000;11-Mar-25;25-Mar-25;14
+S002;Agis Qolbi;B;Makan;250000;21-Mar-25;24-Mar-25;3
+S003;M ramdan bani hamzah;B;Makan;250000;01-Jan-25;05-Jan-25;4
+S004;M Nazrul Izam;C;Makan;250000;10-Feb-25;23-Feb-25;13
+S005;M lutfi jauhar;A;Asrama;400000;23-Jan-25;07-Feb-25;15
+S006;M jafar sodiq;B;Makan;250000;10-Jan-25;29-Jan-25;19
+S007;Ahmad sandi;A;Makan;250000;07-Feb-25;13-Feb-25;6
+S008;Fauzan Triana;B;Makan;250000;27-Feb-25;17-Mar-25;18
+S009;M Badarullah;B;Makan;250000;15-Jan-25;16-Jan-25;1
+S010;Aldi Firmansyah;B;Asrama;400000;09-Feb-25;17-Feb-25;8
+S011;Fauzan khoerul anam;A;Makan;250000;15-Feb-25;01-Mar-25;14
+S012;Rizki sebastian;A;Makan;250000;11-Jan-25;17-Jan-25;6
+S013;m nizam;B;Asrama;400000;17-Jan-25;05-Feb-25;19
+S014;Mansur muhammad;A;Makan;250000;04-Feb-25;20-Feb-25;16
+S015;Alamsyah;C;Asrama;400000;20-Feb-25;22-Feb-25;2
+S016;Fadlullah;A;Asrama;400000;20-Jan-25;04-Feb-25;15
+S017;M mirza;A;Asrama;400000;03-Mar-25;15-Mar-25;12
+S018;M safik;B;Makan;250000;18-Feb-25;27-Feb-25;9
+S019;Bintang pradiva;A;Asrama;400000;12-Feb-25;21-Feb-25;9
+S020;M Putra Adi Wibowo;A;Makan;250000;23-Jan-25;24-Jan-25;1
+S021;Sayyid Hafid Alwi;C;Asrama;400000;24-Feb-25;11-Mar-25;15
+S022;Wiwin Wahyudi;C;Makan;250000;22-Mar-25;25-Mar-25;3
+S023;M Rizal Fadli;B;Asrama;400000;01-Jan-25;05-Jan-25;4
+S024;Bayu Maqdis Darussalam;C;Asrama;400000;19-Feb-25;06-Mar-25;15
+S025;M Faauzan Al Fazri;C;Makan;250000;09-Feb-25;15-Feb-25;6
+S026;M Milzan Al Afriji;B;Makan;250000;26-Feb-25;10-Mar-25;12
+S027;Asmad Rojali;A;Asrama;400000;02-Feb-25;07-Feb-25;5
+S028;M Asror Fatoni;C;Asrama;400000;22-Mar-25;25-Mar-25;3
+S029;Hendri Maulana;A;Asrama;400000;12-Mar-25;29-Mar-25;17
+S030;M Zacky Nur;B;Asrama;400000;19-Feb-25;19-Feb-25;0
+S031;M Tamam Al Musyafa;A;Asrama;400000;07-Jan-25;18-Jan-25;11
+S032;M Syafi'I;C;Makan;250000;21-Mar-25;25-Mar-25;4
+S033;Ahmad Setiawan;B;Asrama;400000;17-Mar-25;24-Mar-25;7
+S034;M Maulana Al Miroz;A;Makan;250000;06-Feb-25;23-Feb-25;17
+S035;Ahmad Haris;C;Asrama;400000;12-Jan-25;16-Jan-25;4
+S036;Dodo Misnanda;C;Makan;250000;01-Jan-25;11-Jan-25;10
+S037;Agus Qomara;B;Makan;250000;03-Mar-25;16-Mar-25;13
+S038;Alfin Marifatun Naim;A;Asrama;400000;23-Feb-25;03-Mar-25;8
+S039;M Faza BAhrul Ilmi;C;Asrama;400000;10-Feb-25;27-Feb-25;17
+S040;Habib Syakil Qoyum;A;Asrama;400000;22-Feb-25;03-Mar-25;9
+S041;aan Hermawan;B;Asrama;400000;20-Jan-25;30-Jan-25;10
+S042;kiki suryana;C;Makan;250000;08-Mar-25;08-Mar-25;0
+S043;nani sam;A;Makan;250000;27-Jan-25;14-Feb-25;18
+S044;Fadilatulrizki;B;Makan;250000;23-Jan-25;01-Feb-25;9
+S045;Rizki firdaus;A;Makan;250000;01-Jan-25;03-Jan-25;2
+S046;Dzikron Faqih;B;Makan;250000;07-Feb-25;24-Feb-25;17
+S047;Kurniawan;C;Asrama;400000;15-Jan-25;24-Jan-25;9
+S048;Reyaan;A;Makan;250000;09-Mar-25;14-Mar-25;5
+S049;Ahmad Marif;A;Makan;250000;20-Feb-25;25-Feb-25;5
+S050;Faqih Aqil;B;Asrama;400000;27-Jan-25;12-Feb-25;16
+S051;Aregga Rahardian;B;Makan;250000;14-Mar-25;22-Mar-25;8
+S052;Winarya;A;Asrama;400000;28-Jan-25;04-Feb-25;7
+S053;al maulana Maulana;A;Makan;250000;28-Jan-25;16-Feb-25;19
+S054;Friski hadi sp;A;Asrama;400000;13-Jan-25;13-Jan-25;0
+S055;Heru Ramadhan;A;Asrama;400000;24-Mar-25;09-Apr-25;16
+S056;M Rasya;C;Makan;250000;27-Feb-25;07-Mar-25;8
+S057;M Zarkasih;C;Asrama;400000;02-Jan-25;12-Jan-25;10
+S058;Dede Sobari;C;Makan;250000;18-Jan-25;05-Feb-25;18
+S059;Aidil Fakhrudin;B;Makan;250000;15-Mar-25;29-Mar-25;14
+S060;M Ramdan Maulana;A;Makan;250000;07-Jan-25;17-Jan-25;10
+S061;Muhammad Al fajiri;A;Makan;250000;05-Feb-25;24-Feb-25;19
+S062;Rehan Mauludin;B;Asrama;400000;28-Jan-25;29-Jan-25;1
+S063;Fathir Khoerul anam;C;Makan;250000;10-Mar-25;26-Mar-25;16
+S064;Khoerul umam;B;Makan;250000;15-Feb-25;15-Feb-25;0
+S065;Alan ;A;Asrama;400000;15-Feb-25;16-Feb-25;1
+S066;Markusalim;B;Makan;250000;24-Jan-25;25-Jan-25;1
+S067;Dodo kosim;C;Asrama;400000;03-Mar-25;21-Mar-25;18
+S068;Angga rangga;B;Makan;250000;07-Jan-25;09-Jan-25;2
+S069;Roidho Febrian;A;Makan;250000;26-Mar-25;08-Apr-25;13
+S070;M Fajar;B;Makan;250000;03-Mar-25;14-Mar-25;11
+S071;Hilman Aris;B;Makan;250000;20-Mar-25;23-Mar-25;3
+S072;Riski Al Rosyid;B;Asrama;400000;17-Mar-25;18-Mar-25;1
+S073;Ilham Abdul Rohman;A;Makan;250000;17-Feb-25;08-Mar-25;19
+S074;Zam Zam;B;Makan;250000;19-Jan-25;03-Feb-25;15
+S075;Kaffie Al Azam;C;Asrama;400000;13-Jan-25;17-Jan-25;4
+S076;Muhamad al ayubi;B;Asrama;400000;16-Mar-25;16-Mar-25;0
+S077;Fahmi Krisna;C;Asrama;400000;23-Feb-25;24-Feb-25;1
+S078;Rajata Hikmah;A;Makan;250000;03-Feb-25;14-Feb-25;11
+S079;Morgan;B;Asrama;400000;15-Jan-25;16-Jan-25;1
+S080;Farid Rizki A;A;Makan;250000;22-Mar-25;07-Apr-25;16
+S081;Aditia Romansyah;B;Asrama;400000;19-Feb-25;01-Mar-25;10
+S082;Rozikin;A;Asrama;400000;24-Feb-25;01-Mar-25;5
+S083;M faitzal asfa;C;Asrama;400000;19-Mar-25;02-Apr-25;14
+S084;Fatuh Rohman;B;Asrama;400000;22-Feb-25;26-Feb-25;4
+S085;Aditia Rijalul;A;Makan;250000;21-Feb-25;02-Mar-25;9
+S086;Kevin Mulki;B;Asrama;400000;06-Mar-25;26-Mar-25;20
+S087;faiz;B;Makan;250000;19-Jan-25;19-Jan-25;0
+S088;yuslil mana;A;Asrama;400000;21-Feb-25;11-Mar-25;18
+S089;Armahedi;A;Asrama;400000;23-Jan-25;11-Feb-25;19
+S090;Ramadhani Azhar;B;Asrama;400000;03-Feb-25;18-Feb-25;15
+S091;Farid Surya Jaya;C;Makan;250000;14-Mar-25;15-Mar-25;1
+S092;Rafasya;A;Asrama;400000;06-Feb-25;06-Feb-25;0
+S093;Iqmal maulana;B;Asrama;400000;23-Feb-25;24-Feb-25;1
+S094;Elfan Fuazan;B;Makan;250000;24-Jan-25;01-Feb-25;8
+S095;M Alfin Al Ghifari;B;Makan;250000;14-Mar-25;30-Mar-25;16
+S096;Andika;A;Makan;250000;12-Feb-25;22-Feb-25;10
+S097;Ahmad Rafi;C;Asrama;400000;13-Feb-25;02-Mar-25;17
+S098;Andres;B;Asrama;400000;28-Mar-25;17-Apr-25;20
+S099;Muhamad Misbahudin;A;Makan;250000;14-Jan-25;25-Jan-25;11
+S100;Al kahf;C;Asrama;400000;01-Feb-25;21-Feb-25;20
+S101;Rhaja akabar;C;Makan;250000;06-Jan-25;23-Jan-25;17
+S102;Putra Bintang;A;Makan;250000;24-Mar-25;29-Mar-25;5
+S103;Tajudin;A;Asrama;400000;27-Jan-25;12-Feb-25;16
+S104;Agisna;C;Makan;250000;08-Jan-25;25-Jan-25;17
+S105;Al bab;A;Asrama;400000;18-Feb-25;27-Feb-25;9
+S106;Dimas Putra Danau;B;Asrama;400000;18-Jan-25;24-Jan-25;6
+S107;Mahdar Ibrahim;B;Makan;250000;16-Mar-25;20-Mar-25;4
+S108;Evan Nahuri;B;Makan;250000;18-Feb-25;26-Feb-25;8
+S109;iIbtisam;A;Makan;250000;26-Jan-25;07-Feb-25;12
+S110;Farhad;A;Makan;250000;01-Mar-25;01-Mar-25;0
+S111;Ibnu Qoyim;C;Asrama;400000;24-Mar-25;11-Apr-25;18
+S112;Hilman Hamidi;B;Asrama;400000;24-Jan-25;03-Feb-25;10
+S113;Hilmi Azizi;A;Asrama;400000;18-Mar-25;05-Apr-25;18
+S114;Nugraha;C;Makan;250000;18-Jan-25;06-Feb-25;19
+S115;Alamakun;B;Asrama;400000;13-Feb-25;04-Mar-25;19
+S116;KaKa ;A;Asrama;400000;26-Mar-25;12-Apr-25;17
+S117;Aldi Nuraiman;A;Makan;250000;28-Mar-25;29-Mar-25;1
+S118;Alif Ramadhan;A;Asrama;400000;02-Mar-25;12-Mar-25;10
+S119;Aufa Abdul M;C;Makan;250000;24-Mar-25;03-Apr-25;10
+S120;Aurel Luqman;B;Asrama;400000;01-Feb-25;03-Feb-25;2
+S121;Demian surya galih;B;Asrama;400000;23-Jan-25;26-Jan-25;3
+S122;Diki Herdiansyah;A;Makan;250000;15-Mar-25;26-Mar-25;11
+S123;Dzikrul Huda;B;Makan;250000;02-Mar-25;21-Mar-25;19
+S124;Imam Haidar;C;Makan;250000;17-Jan-25;02-Feb-25;16
+S125;Marwansyah;C;Asrama;400000;24-Feb-25;28-Feb-25;4
+S126;M Asrori;A;Asrama;400000;16-Feb-25;27-Feb-25;11
+S127;M ihsan MTS;A;Asrama;400000;23-Mar-25;05-Apr-25;13
+S128;M ikhsan SMK;B;Asrama;400000;25-Feb-25;13-Mar-25;16
+S129;M ridho;B;Asrama;400000;03-Jan-25;07-Jan-25;4
+S130;M syafarudin;B;Asrama;400000;01-Jan-25;14-Jan-25;13
+S131;M Zidan;C;Makan;250000;11-Jan-25;16-Jan-25;5
+S132;Rendi Jamil;C;Makan;250000;16-Feb-25;08-Mar-25;20
+S133;Ridho Ramadahan;B;Asrama;400000;04-Feb-25;21-Feb-25;17
+S134;Randi Sahir;A;Asrama;400000;27-Mar-25;10-Apr-25;14
+S135;Azka Risal;B;Asrama;400000;03-Feb-25;20-Feb-25;17
+S136;Koko;C;Asrama;400000;04-Jan-25;06-Jan-25;2
+S137;Abdul Ghoni;C;Makan;250000;15-Mar-25;21-Mar-25;6
+S138;Wildan Firdaus;C;Asrama;400000;21-Jan-25;29-Jan-25;8
+S139;Agist Azkia;C;Asrama;400000;13-Mar-25;16-Mar-25;3
+S140;Ahmad Sayufi;B;Makan;250000;10-Jan-25;22-Jan-25;12
+S141;Aldi Herdiansyah;C;Makan;250000;09-Jan-25;16-Jan-25;7
+S142;Atep Aliyudin;B;Makan;250000;06-Jan-25;26-Jan-25;20
+S143;Cawi Dana;B;Asrama;400000;15-Feb-25;04-Mar-25;17
+S144;Daffa Laucil M;B;Asrama;400000;23-Jan-25;23-Jan-25;0
+S145;Denis Aditia;B;Makan;250000;28-Jan-25;07-Feb-25;10
+S146;Syahrul Alawi;B;Asrama;400000;03-Feb-25;20-Feb-25;17
+S147;Fajri M;C;Makan;250000;26-Jan-25;26-Jan-25;0
+S148;Hamas Syafarudin;B;Makan;250000;15-Jan-25;15-Jan-25;0
+S149;Iqtidar zaidan;C;Asrama;400000;16-Jan-25;17-Jan-25;1
+S150;Imam Mahdi;A;Makan;250000;06-Mar-25;16-Mar-25;10
+S151;M Abduh;A;Asrama;400000;18-Mar-25;28-Mar-25;10
+S152;M Fraditya fahri;A;Makan;250000;16-Mar-25;24-Mar-25;8
+S153;Kamalin;C;Asrama;400000;20-Feb-25;21-Feb-25;1
+S154;Ananta;B;Makan;250000;27-Feb-25;12-Mar-25;13
+S155;Yuga Fazri;A;Makan;250000;17-Feb-25;06-Mar-25;17
+S156;M ial;A;Makan;250000;04-Mar-25;23-Mar-25;19
+S157;Ilham Maulana;B;Asrama;400000;07-Jan-25;13-Jan-25;6
+S158;Azzam Ramadhan;A;Makan;250000;28-Mar-25;28-Mar-25;0
+S159;M Nizar;A;Asrama;400000;18-Feb-25;03-Mar-25;13
+S160;Zaki Syahputra;B;Asrama;400000;07-Mar-25;25-Mar-25;18
+S161;Aldiana Putra;C;Asrama;400000;22-Jan-25;03-Feb-25;12
+S162;Hafidz Ahmad Fatah;B;Asrama;400000;28-Jan-25;02-Feb-25;5
+S163;M Bilaludin;C;Makan;250000;23-Jan-25;11-Feb-25;19
+S164;M Arga Sutriawan;B;Asrama;400000;21-Feb-25;28-Feb-25;7
+S165;Ardan;A;Makan;250000;28-Feb-25;08-Mar-25;8
+S166;Mukhaimin Faturrozi;B;Makan;250000;09-Mar-25;29-Mar-25;20
+S167;Nizar Al Kautsar;B;Makan;250000;08-Mar-25;13-Mar-25;5
+S168;Arda;A;Makan;250000;03-Mar-25;14-Mar-25;11
+S169;M Bintang Rizki Raja F;A;Makan;250000;10-Jan-25;19-Jan-25;9
+S170;Noval Akbar Zaki;C;Makan;250000;28-Feb-25;20-Mar-25;20
+S171;Muhamad Gian;B;Makan;250000;08-Jan-25;23-Jan-25;15
+S172;Ganiah Agus Ramadhani;A;Makan;250000;05-Jan-25;15-Jan-25;10
+S173;Afif Faisal;B;Makan;250000;21-Jan-25;03-Feb-25;13
+S174;Didi Sulardi;B;Asrama;400000;22-Feb-25;14-Mar-25;20
+S175;M Fariz Arafad;B;Makan;250000;15-Feb-25;07-Mar-25;20
+S176;M Farhan;B;Makan;250000;05-Jan-25;21-Jan-25;16
+S177;Juhrup Alby;B;Asrama;400000;14-Jan-25;16-Jan-25;2
+S178;Akbar maulana;A;Asrama;400000;17-Jan-25;21-Jan-25;4
+S179;Wisnu Muhamad sumarti;A;Makan;250000;01-Feb-25;08-Feb-25;7
+S180;Ade Hamdani;C;Makan;250000;15-Mar-25;23-Mar-25;8
+S181;M fahri;A;Makan;250000;19-Mar-25;06-Apr-25;18
+S182;Sigit Maulana;C;Makan;250000;23-Feb-25;02-Mar-25;7
+S183;Agung Kurniawan;A;Makan;250000;04-Jan-25;10-Jan-25;6
+S184;Ahmad Hafidz Furqon;A;Makan;250000;12-Jan-25;23-Jan-25;11
+S185;Daffa Zaidan;C;Asrama;400000;02-Jan-25;21-Jan-25;19
+S186;M chikal Al Fatih;B;Makan;250000;16-Mar-25;16-Mar-25;0
+S187;M Kalimatal Yasin;A;Makan;250000;21-Mar-25;10-Apr-25;20
+S188;M Risky Syadzabil;A;Makan;250000;14-Mar-25;30-Mar-25;16
+S189;Musfauzi zulfasah;C;Makan;250000;14-Feb-25;20-Feb-25;6
+S190;M Heriawan;C;Asrama;400000;21-Feb-25;24-Feb-25;3
+S191;Lucky Kurniawan;C;Asrama;400000;16-Jan-25;20-Jan-25;4
+S192;Alwi Mubarok;A;Makan;250000;26-Feb-25;17-Mar-25;19
+S193;Kaffa Alayya NAsrullah;B;Asrama;400000;12-Mar-25;21-Mar-25;9
+S194;Nadzif Alwi;A;Makan;250000;13-Jan-25;21-Jan-25;8
+S195;Asya Pratama;B;Makan;250000;11-Feb-25;01-Mar-25;18
+S196;Idhar Hanif Abduulah;A;Makan;250000;07-Mar-25;19-Mar-25;12
+S197;Mitra Bayu Pamunkas;B;Asrama;400000;26-Mar-25;05-Apr-25;10
+S198;Ahmad Rizwan Ramdhan;A;Makan;250000;02-Feb-25;12-Feb-25;10
+S199;Arjuna Aimerul Azzam;A;Makan;250000;07-Jan-25;15-Jan-25;8
+S200;Ilham Pamungkas;A;Asrama;400000;16-Feb-25;24-Feb-25;8
+S201;Ahmad Nur Fatah Maulida M;C;Asrama;400000;05-Feb-25;09-Feb-25;4
+S202;Eko Julianto;C;Makan;250000;04-Feb-25;20-Feb-25;16
+S203;M Rijalil Setiawan;C;Asrama;400000;25-Mar-25;02-Apr-25;8
+S204;;B;Asrama;400000;11-Jan-25;28-Jan-25;17
+S205;;C;Makan;250000;15-Feb-25;15-Feb-25;0
+S206;Fiona;B;Makan;250000;17-Mar-25;28-Mar-25;11
+S207;George;A;Asrama;400000;14-Jan-25;20-Jan-25;6
+S208;Hannah;C;Asrama;400000;04-Jan-25;15-Jan-25;11
+S209;Ian;C;Makan;250000;16-Mar-25;22-Mar-25;6
+S210;Julia;A;Makan;250000;28-Mar-25;12-Apr-25;15
+S211;Kevin;C;Makan;250000;09-Feb-25;12-Feb-25;3
+S212;Lily;B;Asrama;400000;05-Jan-25;06-Jan-25;1
+S213;Martin;A;Asrama;400000;27-Jan-25;28-Jan-25;1
+S214;Nina;A;Asrama;400000;11-Feb-25;24-Feb-25;13
+S215;Oscar;B;Asrama;400000;01-Mar-25;01-Mar-25;0
+S216;Paula;C;Makan;250000;18-Mar-25;23-Mar-25;5
+S217;Quentin;B;Asrama;400000;14-Jan-25;14-Jan-25;0
+S218;Rita;B;Asrama;400000;16-Mar-25;26-Mar-25;10
+S219;Samuel;A;Makan;250000;24-Feb-25;09-Mar-25;13
+S220;Tina;A;Asrama;400000;27-Feb-25;06-Mar-25;7
+S221;Umar;A;Makan;250000;28-Mar-25;07-Apr-25;10
+S222;Vera;C;Asrama;400000;14-Jan-25;22-Jan-25;8
+S223;William;B;Makan;250000;15-Feb-25;18-Feb-25;3
+S224;Xenia;A;Makan;250000;21-Feb-25;10-Mar-25;17
+S225;Yusuf;A;Makan;250000;24-Mar-25;30-Mar-25;6
+S226;Zara;C;Asrama;400000;15-Feb-25;04-Mar-25;17
+S227;Aiden;A;Makan;250000;21-Mar-25;05-Apr-25;15
+S228;Brooke;B;Asrama;400000;08-Feb-25;24-Feb-25;16
+S229;Calvin;B;Makan;250000;21-Jan-25;09-Feb-25;19
+S230;Dina;A;Asrama;400000;28-Feb-25;28-Feb-25;0
+S231;Eli;B;Makan;250000;07-Jan-25;14-Jan-25;7
+S232;Farah;C;Makan;250000;17-Mar-25;31-Mar-25;14
+S233;Gavin;A;Asrama;400000;07-Jan-25;10-Jan-25;3
+S234;Helena;C;Makan;250000;25-Jan-25;03-Feb-25;9
+S235;Imran;B;Asrama;400000;15-Feb-25;23-Feb-25;8
+S236;Jade;A;Makan;250000;02-Jan-25;21-Jan-25;19
+S237;Kai;B;Asrama;400000;10-Mar-25;22-Mar-25;12
+S238;Linda;B;Makan;250000;13-Mar-25;28-Mar-25;15
+S239;Mason;A;Makan;250000;19-Jan-25;20-Jan-25;1
+S240;Nora;A;Makan;250000;04-Feb-25;24-Feb-25;20
+S241;Owen;C;Asrama;400000;09-Jan-25;15-Jan-25;6
+S242;Pia;B;Makan;250000;10-Feb-25;12-Feb-25;2
+S243;Rudy;B;Asrama;400000;12-Jan-25;25-Jan-25;13
+S244;Sara;A;Asrama;400000;27-Jan-25;11-Feb-25;15
+S245;Theo;C;Asrama;400000;18-Feb-25;19-Feb-25;1
+S246;Uma;B;Makan;250000;08-Mar-25;27-Mar-25;19
+S247;Vino;B;Makan;250000;23-Jan-25;30-Jan-25;7
+S248;Wanda;A;Makan;250000;25-Jan-25;03-Feb-25;9
+S249;Zain;C;Makan;250000;04-Jan-25;13-Jan-25;9
+S250;Maya;A;Asrama;400000;04-Feb-25;10-Feb-25;6
+S251;Adam;A;Makan;250000;09-Feb-25;15-Feb-25;6
+S252;Bella;B;Makan;250000;04-Mar-25;19-Mar-25;15
+S253;Cindy;B;Makan;250000;03-Jan-25;04-Jan-25;1
+S254;David;B;Asrama;400000;17-Feb-25;01-Mar-25;12
+S255;Evan;A;Makan;250000;19-Feb-25;05-Mar-25;14
+S256;Fiona;A;Makan;250000;06-Jan-25;20-Jan-25;14
+S257;George;A;Asrama;400000;18-Jan-25;22-Jan-25;4
+S258;Hannah;A;Asrama;400000;22-Jan-25;24-Jan-25;2
+S259;Ian;C;Asrama;400000;03-Mar-25;04-Mar-25;1
+S260;Julia;C;Makan;250000;28-Mar-25;11-Apr-25;14
+S261;Kevin;A;Asrama;400000;09-Mar-25;15-Mar-25;6
+S262;Lily;A;Makan;250000;23-Feb-25;04-Mar-25;9
+S263;Martin;B;Makan;250000;03-Feb-25;05-Feb-25;2
+S264;Nina;A;Makan;250000;26-Jan-25;27-Jan-25;1
+S265;Oscar;C;Asrama;400000;11-Mar-25;20-Mar-25;9
+S266;Paula;B;Asrama;400000;25-Jan-25;14-Feb-25;20
+S267;Quentin;A;Makan;250000;25-Mar-25;31-Mar-25;6
+S268;Rita;C;Asrama;400000;02-Jan-25;05-Jan-25;3
+S269;Samuel;A;Makan;250000;05-Mar-25;25-Mar-25;20
+S270;Tina;C;Asrama;400000;25-Mar-25;04-Apr-25;10
+S271;Umar;B;Makan;250000;10-Jan-25;29-Jan-25;19
+S272;Vera;A;Asrama;400000;05-Feb-25;07-Feb-25;2
+S273;William;B;Makan;250000;08-Jan-25;23-Jan-25;15
+S274;Xenia;B;Makan;250000;22-Feb-25;28-Feb-25;6
+S275;Yusuf;A;Makan;250000;22-Mar-25;28-Mar-25;6
+S276;Zara;C;Asrama;400000;24-Mar-25;06-Apr-25;13
+S277;Aiden;A;Asrama;400000;18-Feb-25;09-Mar-25;19
+S278;Brooke;B;Asrama;400000;19-Feb-25;03-Mar-25;12
+S279;Calvin;A;Asrama;400000;13-Feb-25;14-Feb-25;1
+S280;Dina;C;Makan;250000;24-Feb-25;10-Mar-25;14
+S281;Eli;C;Makan;250000;11-Mar-25;22-Mar-25;11
+S282;Farah;C;Makan;250000;17-Feb-25;05-Mar-25;16
+S283;Gavin;A;Makan;250000;18-Jan-25;05-Feb-25;18
+S284;Helena;C;Makan;250000;26-Feb-25;09-Mar-25;11
+S285;Imran;A;Makan;250000;02-Feb-25;13-Feb-25;11
+S286;Jade;C;Asrama;400000;26-Feb-25;12-Mar-25;14
+S287;Kai;B;Makan;250000;11-Mar-25;29-Mar-25;18
+S288;Linda;A;Makan;250000;14-Mar-25;22-Mar-25;8
+S289;Mason;A;Asrama;400000;05-Jan-25;13-Jan-25;8
+S290;Nora;A;Asrama;400000;15-Mar-25;27-Mar-25;12
+S291;Owen;B;Makan;250000;19-Feb-25;25-Feb-25;6
+S292;Pia;A;Asrama;400000;05-Feb-25;05-Feb-25;0
+S293;Rudy;A;Asrama;400000;04-Jan-25;18-Jan-25;14
+S294;Sara;C;Makan;250000;04-Feb-25;24-Feb-25;20
+S295;Theo;C;Asrama;400000;01-Feb-25;19-Feb-25;18
+S296;Uma;A;Makan;250000;07-Feb-25;22-Feb-25;15
+S297;Vino;A;Makan;250000;05-Mar-25;08-Mar-25;3
+S298;Wanda;A;Makan;250000;06-Mar-25;07-Mar-25;1
+S299;Zain;B;Makan;250000;19-Feb-25;20-Feb-25;1
+S300;Maya;C;Makan;250000;28-Feb-25;06-Mar-25;6
